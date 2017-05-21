@@ -4,4 +4,6 @@
 
 * [Verifiable Claims Use Cases](https://opencreds.github.io/vc-use-cases/)
 
+* [Linked Data Signatures 1.0](https://w3c-dvcg.github.io/ld-signatures/)
+
 * [Credentials Community Group](https://www.w3.org/community/credentials/)
