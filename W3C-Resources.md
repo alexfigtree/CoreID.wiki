@@ -6,4 +6,7 @@
 
 * [Linked Data Signatures 1.0](https://w3c-dvcg.github.io/ld-signatures/)
 
+* [The Security Vocabulary](https://web-payments.org/vocabs/security)
+>The Security vocabulary is used to enable Internet-based applications to encrypt, decrypt, and digitally sign information expressed as Linked Data. It also provides vocabulary terms for the creation and management of a decentralized Public Key Infrastructure via the Web.
+
 * [Credentials Community Group](https://www.w3.org/community/credentials/)
