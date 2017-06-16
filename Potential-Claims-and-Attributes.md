@@ -7,6 +7,7 @@
 * Verification of Employment: CU as employer (encapsulating [1005](https://www.fanniemae.com/content/guide_form/1005.pdf))
 * Verification of Deposits: CU checking/saving account (encapsulating [1006](https://www.fanniemae.com/content/guide_form/1006.pdf))
 * Verification of Insurance: CU as insurer (encapsulating [B-2-01](https://www.fanniemae.com/content/guide/servicing/b/2/01.html#Evidencing.20Acceptable.20Property.20Insurance), [B-4-02](https://www.fanniemae.com/content/guide/servicing/b/4/02.html) etc)
+* DCU FICO Score: CU as checking account provider: https://www.dcu.org/account-services/FICO.html
  
 # Other Candidate Attributes and Claims
 * Member number: CU Member #
