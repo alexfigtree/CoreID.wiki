@@ -18,3 +18,25 @@
 * Public key: Any Member's verified public (eg, [this](http://pgp.mit.edu/pks/lookup?op=get&search=0x968210A82FF33E21))
 * Social profile: Member’s verified Twitter, Facebook, LinkedIn, etc profile(s)
 * Crypto address: Member's verified Public Blockchain (eg [this](https://blockchain.info/address/1K3NvcuZzVTueHW1qhkG2Cm3viRkh2EXJp) or [this](https://ethdb.io/account/0x84a90e21d9d02e30ddcea56d618aa75ba90331ff), [Keybase](https://keybase.io/civics),  [OneName](https://onename.com/dazza), etc address or profile
+
+
+---
+
+# Possible Format
+
+{
+  "payload": {
+    "iss": "https://example.com",
+    "exp": 123456789,
+    "iat": 123456789
+  },
+  "signatures": [
+    {
+      "protected": {
+        "typ": "JWS",
+        "alg": "KS256"
+      },
+      "signature": "MEYCIQCkoMXTCTI9FIj4Cl_yOkbjlqrjpErs3lkapPJfgRPwYgIhAPzjOnWNW0MV5NQitHCkaows8Oy5pA1N1nJLHIAtlQhV"
+    }
+  ]
+}
