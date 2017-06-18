@@ -24,6 +24,13 @@
 
 # Possible Format
 
+
+## First Example
+
+https://github.com/anvilresearch/jose/blob/master/examples/KS256-JWD-Sign.js
+
+## Second 
+
 {
   "payload": {
     "iss": "https://example.com",
