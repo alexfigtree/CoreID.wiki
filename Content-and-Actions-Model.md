@@ -26,9 +26,12 @@
 
 * The user can 1 select a file to sign from the file list (and also perhaps from the file view directly if we wish) and 2 take an action to "sign the file".  
 * The above action should display the file to use for the to inspect and provide a "sign" action if/when they are ready to execute their digital signature on that file.
-* 
+* The result of the signature function changes the "state" of the file in the file list from unsigned to signed by the user.
 
 ## Share File
+
+* This requies selection of a file and use takes action to share file.
+* When above happens the useer should be presented a type-in filed to identify the other user to whom a request for signature is to be transmitted.  This will be an email for our demo and could be a name.id, CU Member ID or public key or other identifier in future.
 
 ## Make Request Signature on File
 
