@@ -11,4 +11,4 @@
 
 ## Make Request Signature on File
 
-## Receive Request for Signarure on File
+## Receive Request for Signature on File
