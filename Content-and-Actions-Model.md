@@ -30,10 +30,13 @@
 
 ## Share File
 
-* This requies selection of a file and use takes action to share file.
-* When above happens the useer should be presented a type-in filed to identify the other user to whom a request for signature is to be transmitted.  This will be an email for our demo and could be a name.id, CU Member ID or public key or other identifier in future.
+* This requires selection of a file and use takes action to share file.
+* When above happens the user should be presented a type-in filed to identify the other user with whom to share the file.  This would presumably email or otherwise transmit the file.
 
 ## Make Request Signature on File
+
+* This requires selection of a file and use takes action to sign file.
+* When above happens the user should be presented a type-in filed to identify the other user to whom a request for signature is to be transmitted.  This will be an email for our demo and could be a name.id, CU Member ID or public key or other identifier in future.
 
 ## Receive Request for Signature on File
 This is a "notice" action that requires only that the user has seen the information on screen that they have a received a request to sign a file.  
