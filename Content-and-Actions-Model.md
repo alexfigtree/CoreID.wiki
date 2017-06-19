@@ -14,7 +14,7 @@
 
 * This a HTML/CSS display of the contents of the JSON attestations and claims file objects, named on that wiki page here https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes
 
-Would be list of files like thisL
+**Would be list of files like this:**
 
 * Verification of Employment
 * Verification of Deposits
@@ -23,6 +23,8 @@ Would be list of files like thisL
 * Address
 * Email
 * Blockchain Public Key
+
+When user inspects any one of these pages they will see content as described here for each item listed above and other: https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes
 
 Member number: CU Member #
 Legal nam
