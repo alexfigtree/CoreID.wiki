@@ -1,6 +1,11 @@
 # Content Model for Core Use Actions and Functions
 
 **Note: Mentions of "list" could be displayed as "table" or in other display visual design.
+* Probably best to mock out default file list (or table) view plage then the pages for view of individual docs (PDF) and last the page for individual attestations and claims (will be content from JSON objects).  After all this is stable the profile page is nice to have but not needed.  
+* Tricky UX challenges to focus on is the "sign" action (we must be sure the user is shown a notice that they are now signing a legal doc and to be sure they have reviewed the terms and want to sign it).  This happens after they select the doc to be signed and when they are viewing the doc itself and can take the action to sign that doc.  Sign mode is different from "view" mode for a doc.  In sign mode the user can take an action (like click green "sign" button) to legally sign with digital signature.  
+* Also tricky (less) is to type the emails of others to sign and send to them.  Nice to have but not requires is to  indicate the sequence they need to sign if that matters.
+* Also tricky is how best to display that attestations or claims have been verified.  Need to be able to click back to the entity that verified the claim (eg the employer that verified claims or the Credit Union that verified deposits in checking account).  User can have more than one verified claim for employment (eg for last employment in past and other claim for current employment)
+* For file list, we need columns that can be "sorted" for "file name" "verified" "document" "attestation" "date uploaded" "date signed" (maybe filters too)
 
 # Key Pages
 
