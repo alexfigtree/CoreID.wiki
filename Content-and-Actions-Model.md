@@ -1,5 +1,7 @@
 # Content Model for Core Use Actions and Functions
 
+**Note: Mentions of "list" could be displayed as "table" or in other display visual design.
+
 # Key Pages
 
 ## File List
