@@ -13,11 +13,14 @@
 
 * Default page for app, i think
 
-## Individual (not list of many) Document View
+## Individual (not list) Document View
 
-* EG A doc preview screen for a List PDF
+* EG A doc preview screen for a List PDF.  
+* When a use clicks a doc file name from the list of files the next page they see is this page.
 
-## Individual (not list of many) Attestations and Claims List View
+## Individual (not list) Attestations and Claims List View
+* When a use clicks a attestation or claim file name from the list of files the next page they see is this page.
+
 
 ## Profile
 
