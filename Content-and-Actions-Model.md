@@ -41,12 +41,9 @@ User Profile info page (lowest priority)
 * Email
 * Blockchain Public Key
 
-When user inspects any one of these pages they will see content as described here for each item listed above and other: https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes
-
-
+When user inspects any one of these pages they will see content as described here for each item listed above and other: https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attribut
 
 ### View Individual Attestation or Claim Page
-
 
 * This a HTML/CSS display of the contents of the JSON attestations and claims file objects, named on that wiki page here https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes
 
