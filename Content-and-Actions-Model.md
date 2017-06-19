@@ -16,8 +16,13 @@
 
 ## Documents
 
+* Lists current PDF documents (would be other doc types in future)
+
 ## Attestations and Claims 
 
+* This page (or view) shows a list of the Attestations and Claims for that user at that time.
+* See: https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes  for the current list.
+* In future this would include other data types (KML/location data of the user, contacts, calendar, receipts, health records, etc)
 # Actions
 
 ## Upload a File
