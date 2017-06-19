@@ -1,4 +1,4 @@
-# Content Model for Use Actions, Functions and Flows
+# Content Model for Core Use Actions and Functions
 
 # Key Pages
 
