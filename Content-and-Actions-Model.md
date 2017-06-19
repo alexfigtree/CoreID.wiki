@@ -1,11 +1,16 @@
-# Content
+# Content Model for Use Actions, Functions and Flows
 
-* PDF docs
-* JSON files
+# Files
 
-# Use Actions, Functions and Flows
+## Documents
 
-# Signing Action
+## Attestations and Claims 
+
+# 
+
+# Actions
+
+## Sign a File
 
 ## Share File
 
