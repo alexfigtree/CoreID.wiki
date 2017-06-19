@@ -17,6 +17,8 @@
 ## Documents
 
 * Lists current PDF documents (would be other doc types in future)
+* Any requests for signatures on files should be conspicuous and the user should be able to say "don't show notice or alert to sign this again" sort of thing but the file should still carry the "state" of "signature requested".
+* The basic display elements
 
 ## Attestations and Claims 
 
