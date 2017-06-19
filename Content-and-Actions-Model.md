@@ -13,11 +13,11 @@
 
 * Default page for app, i think
 
-## Individual Document View
+## Individual (not list of many) Document View
 
 * EG A doc preview screen for a List PDF
 
-## Individual Attestations and Claims List View
+## Individual (not list of many) Attestations and Claims List View
 
 ## Profile
 
