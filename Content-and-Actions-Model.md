@@ -2,7 +2,9 @@
 
 # Key Pages
 
-## Default App View: File List
+## File List
+
+* Default page for app, i think
 
 ## Individual Document View
 
@@ -10,7 +12,24 @@
 
 ## Individual Attestations and Claims View
 
-* This a HTML/CSS display of the contents of the JSON attestations and claims file objects, named on that wiki page.
+* This a HTML/CSS display of the contents of the JSON attestations and claims file objects, named on that wiki page here https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes
+
+Would be list of files like thisL
+
+* Verification of Employment
+* Verification of Deposits
+* Verification of Insurance
+* FICO Score 
+* Address
+* Email
+* Blockchain Public Key
+
+Member number: CU Member #
+Legal nam
+
+## Profile
+
+User Profile info page (lowest priority)
 
 # Files
 
@@ -25,6 +44,7 @@
 * This page (or view) shows a list of the Attestations and Claims for that user at that time.
 * See: https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes  for the current list.
 * In future this would include other data types (KML/location data of the user, contacts, calendar, receipts, health records, etc)
+
 # Actions
 
 ## Upload a File
