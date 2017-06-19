@@ -8,11 +8,28 @@
 
 ## Individual Document View
 
-* EG A doc preview screen for a PDF
+* EG A doc preview screen for a List PDF
 
-## Individual Attestations and Claims View
+## Individual Attestations and Claims List View
 
-* This a HTML/CSS display of the contents of the JSON attestations and claims file objects, named on that wiki page here https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes
+## Profile
+
+User Profile info page (lowest priority)
+
+# Files
+
+## Documents List View Page
+
+* Lists current PDF documents (would be other doc types in future)
+* Any requests for signatures on files should be conspicuous and the user should be able to say "don't show notice or alert to sign this again" sort of thing but the file should still carry the "state" of "signature requested".
+
+### View Individual Doc Page
+
+## Attestations and Claims 
+
+* This page (or view) shows a list of the Attestations and Claims for that user at that time.
+* See: https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes  for the current list.
+* In future this would include other data types (KML/location data of the user, contacts, calendar, receipts, health records, etc)
 
 **Would be list of files like this:**
 
@@ -26,26 +43,15 @@
 
 When user inspects any one of these pages they will see content as described here for each item listed above and other: https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes
 
-Member number: CU Member #
-Legal nam
 
-## Profile
 
-User Profile info page (lowest priority)
+### View Individual Attestation or Claim Page
 
-# Files
 
-## Documents
+* This a HTML/CSS display of the contents of the JSON attestations and claims file objects, named on that wiki page here https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes
 
-* Lists current PDF documents (would be other doc types in future)
-* Any requests for signatures on files should be conspicuous and the user should be able to say "don't show notice or alert to sign this again" sort of thing but the file should still carry the "state" of "signature requested".
-* The basic display elements
-
-## Attestations and Claims 
-
-* This page (or view) shows a list of the Attestations and Claims for that user at that time.
-* See: https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes  for the current list.
-* In future this would include other data types (KML/location data of the user, contacts, calendar, receipts, health records, etc)
+* EG For Employment will show name of employerm addy of employer years and 
+* We need to figure out a visual display that indicates this data is verified
 
 # Actions
 
