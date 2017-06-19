@@ -10,6 +10,9 @@
 
 ## Sign a File
 
+* The user can 1 select a file to sign from the file list (and also perhaps from the file view directly if we wish) and 2 take an action to "sign the file".  
+* The above action should display the file to use for the to inspect and provide a "sign" action if/when they are ready to execute their digital signature on that file.
+
 ## Share File
 
 ## Make Request Signature on File
