@@ -30,6 +30,38 @@ Let's try including the following for a start, to see how it all works at the po
 * Mobile Phone
 * Blockchain Digital Signature Key
 
+**In the Context of a Table View**
+
+While there are many other ways to display a batch of files than in a table view, here is an example of the type of information we'd expect to see: 
+
+Here is an example for Ship-To Address
+
+File Name: Ship-To Address
+Document: No
+Attestation: Yes
+Date Added: March 7, 2016
+Date signed: March 19, 2016 
+Verified: Self-Asserted
+
+Here is an example for Home Address
+
+File Name: Home Address
+Document: No
+Attestation: Yes
+Date Added: February 2, 2016
+Date signed: February 10, 2016 
+Verified: Yes
+
+File Name: Promissory Note
+Document: Yes
+Attestation: No
+Date Added: April 22, 2017
+Date signed: Unsigned 
+Verified: No
+
+Note that "ship-to" address is self-asserted and "home address" is a "verified claim".  In this demo, the home address is verified by the CU as the mailing address of a depository account holder in compliance with KYC rules.  
+
+
 ## Individual (not list) Document View
 
 * EG A doc preview screen for a List PDF.  
