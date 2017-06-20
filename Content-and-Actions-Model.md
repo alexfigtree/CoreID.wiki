@@ -7,6 +7,10 @@
 * Also tricky is how best to display that attestations or claims have been verified.  Need to be able to click back to the entity that verified the claim (eg the employer that verified claims or the Credit Union that verified deposits in checking account).  User can have more than one verified claim for employment (eg for last employment in past and other claim for current employment)
 * For file list, we need columns that can be "sorted" for "file name" "verified" "document" "attestation" "date uploaded" "date signed" (maybe filters too)
 
+# Use Case
+
+See: https://github.com/mitmedialab/CoreID/blob/master/CreditUnionUseCase.md 
+
 # Key Pages
 
 ## File List
