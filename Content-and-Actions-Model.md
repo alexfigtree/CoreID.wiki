@@ -11,7 +11,24 @@
 
 ## File List
 
-* Default page for app, i think
+This would be the default page for app
+
+Let's try including the following for a start, to see how it all works at the point in time a user has some content in their app:
+
+**For PDF documents, list:**
+* "mortgage application" (signed)
+* "promissory note" (unsigned)
+* "membership agreement" (signed)
+
+**For Attestations and Claims, list:**
+* Verification of Employment
+* Verification of Deposits
+* FICO Score 
+* Home Address
+* Ship-To Address
+* Primary Email
+* Mobile Phone
+* Blockchain Digital Signature Key
 
 ## Individual (not list) Document View
 
@@ -47,9 +64,11 @@ User Profile info page (lowest priority)
 * Verification of Deposits
 * Verification of Insurance
 * FICO Score 
-* Address
-* Email
-* Blockchain Public Key
+* Home Address
+* Ship-To Address
+* Primary Email
+* Mobile Phone
+* Blockchain Digital Signature Key
 
 When user inspects any one of these pages they will see content as described here for each item listed above and other: https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attribut
 
@@ -57,12 +76,14 @@ When user inspects any one of these pages they will see content as described her
 
 * This a HTML/CSS display of the contents of the JSON attestations and claims file objects, named on that wiki page here https://github.com/alexfigtree/CoreID/wiki/Potential-Claims-and-Attributes
 
-* EG For Employment will show name of employerm addy of employer years and 
-* We need to figure out a visual display that indicates this data is verified
+* EG For Employment will show name of employer, address of employer, years of employment, et 
+* We need to figure out a visual display that indicates this data is verified.
 
 # Actions
 
 ## Upload a File
+
+* This should be a file chooser.
 
 ## Sign a File
 
