@@ -66,6 +66,7 @@ Note that "ship-to" address is self-asserted and "home address" is a "verified c
 
 * EG A doc preview screen for a List PDF.  
 * When a use clicks a doc file name from the list of files the next page they see is this page.
+* This is an example individual PDF doc: https://github.com/alexfigtree/CoreID/blob/master/docs/PDF-Contract-PromissoryNotePlaceholder.pdf  (for download, use: https://github.com/alexfigtree/CoreID/raw/master/docs/PDF-Contract-PromissoryNotePlaceholder.pdf)
 
 ## Individual (not list) Attestations and Claims List View
 * When a use clicks a attestation or claim file name from the list of files the next page they see is this page.
