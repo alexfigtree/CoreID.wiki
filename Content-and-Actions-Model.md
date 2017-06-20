@@ -16,9 +16,9 @@ This would be the default page for app
 Let's try including the following for a start, to see how it all works at the point in time a user has some content in their app:
 
 **For PDF documents, list:**
-* "mortgage application" (signed)
-* "promissory note" (unsigned)
-* "membership agreement" (signed)
+* Mortgage Application (signed)
+* Promissory Note (unsigned)
+* Membership Agreement (signed)
 
 **For Attestations and Claims, list:**
 * Verification of Employment
