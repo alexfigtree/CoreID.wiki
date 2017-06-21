@@ -48,3 +48,24 @@ https://github.com/anvilresearch/jose/blob/master/examples/KS256-JWD-Sign.js
     }
   ]
 }
+```
+
+
+# Content of Example Verified Employment Claim
+
+* Note: This is an unsettled area still and there is not yet consensus on the process and format or other aspects of verified claims.  
+
+Verification of Employment
+
+* "Consent of Employee" 
+  * "Signature of the Subject"
+  * "Date of Subject's Signature"
+
+* "Name & address of Employer"
+
+* "Start/End Dates of Employment"
+
+* "Signature of Employer"
+
+* "Date of Employer's Signature"
+
