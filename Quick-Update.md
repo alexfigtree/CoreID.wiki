@@ -32,6 +32,6 @@ As mentioned before the client side app is not allowed to make changes to any of
 
 ## Open Questions or Other Agenda Items
 
-* Dazza: "Can you provide a link (above in the update section) to a quick video walkthrough of the current code so I have something up to date for feedback and discussion?"
+* Dazza: "Andrew, can you please provide a link (above in the update section) to a quick video walkthrough of the current code so I have something up to date for feedback and discussion?"
 
-* Andrew Koh: "...can we figure out what the official format for things are going to be?  because documents and claims have completely different formats which is weird but for now I'm just working around it also I pushed to signing code for documents"
+* Andrew Koh: "Dazza...can we figure out what the official format for things are going to be?  because documents and claims have completely different formats which is weird but for now I'm just working around it also I pushed to signing code for documents"
