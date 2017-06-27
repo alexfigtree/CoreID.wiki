@@ -35,3 +35,5 @@ As mentioned before the client side app is not allowed to make changes to any of
 * For Andrew: "Can you please provide a link (above in the update section) to a quick video walkthrough of the current code so I have something up to date for feedback and discussion?"
 
 * For Dazza  "...can we figure out what the official format for things are going to be?  because documents and claims have completely different formats which is weird but for now I'm just working around it also I pushed to signing code for documents"
+
+* For Andrew: "How can we update the code so verification does not depend on file location"
