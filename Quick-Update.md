@@ -1,4 +1,15 @@
+# Update for June 27, 2017
 
+## Participants & Purpose
+
+**Participants**:
+
+* Andrew Koh
+* Dazza Greenwood
+
+**Meeting Purpose**:
+
+This is a routine update/feedback session pertaining to development of open source blockchain digital signature code being developed by Andrew Koh as an MIT student worker on the Human Dynamics research group open source R&D/prototype project of Dazza Greenwood at the MIT Media Lab.   
 
 ## Update on Progress Thus Far
 
