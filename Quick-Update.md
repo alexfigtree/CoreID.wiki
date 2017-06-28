@@ -16,7 +16,7 @@ This is a routine update/feedback session pertaining to development of open sour
 ### Video 
 
 * Short walk through of current code with explanatory voice track.  
-* URL: _______________
+* URL: https://www.youtube.com/watch?v=1h0EkD9UlgY&feature=youtu.be
 
 ### Signing
 
