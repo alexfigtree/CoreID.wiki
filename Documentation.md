@@ -1,7 +1,7 @@
 # Running bitcoind
 First download the binaries that correspond to your system https://bitcoin.org/en/download
 Download the tar.gz and unpackage it.
-For testing I suggest not using mainnet and instead use regtest or testnet, so you don't download the entire blockchain to just run the rpc server. If you run bitcoind once a .bitcoin folder will be generated in the home directory if you are running linux. Then you can delete all the contents and add a bitcoin.conf file with the following configurations
+For testing I suggest not using mainnet and instead use regtest or testnet, so you don't download the entire blockchain to just run the rpc server. If you run bitcoind once a .bitcoin folder will be generated in the home directory if you are running linux. Then you can delete all the contents and add a bitcoin.conf file with the following configurations     
 regtest=1     
 rpcuser=user    
 rpcpassword=pass     
